@@ -4,7 +4,8 @@
 
 <p align="center">Drawing inspired by <code>Lateralus</code> by <code>TOOL</code></p>
 
-> *(About Me): My favourite song is `Third Eye` by `TOOL` or `Getaway Car` by `Audioslave` - depends on the mood.*
+> (About Me): <br>
+> *My favourite song is `Third Eye` by `TOOL` or `Getaway Car` by `Audioslave` - depends on the mood.*
 
 ### Technical Quasi-Outlook
 
@@ -17,7 +18,7 @@
 | GalaxyTiles | Planned | ~ Early '27 - Mid '27 | - |
 | APU `(FASE-APU)` | Paused until Mar '27 | ~ Mid '26 - TBD | [x](https://github.com/rmit-wgbowley/APU) |
 | Helical RailGun `(CoilGun V2)` | Planned | ~ Mid '27 - TBD | - |
-| APE `(Atmosphere Electric Propulsion)` | Planned | ~ Early '28 (TBD) | - |
+| AEP `(Atmosphere Electric Propulsion)` | Planned | ~ Early '28 (TBD) | - |
 
 
 ---
