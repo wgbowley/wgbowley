@@ -17,7 +17,7 @@
 | deBerg-in-Python | Active  | ~ Early '27 - TBD | [x](https://github.com/wgbowley/deBerg-in-Python) |
 | GalaxyTiles | Planned | ~ Early '27 - Mid '27 | - |
 | APU `(FASE-APU)` | Paused until Mar '27 | ~ Mid '26 - TBD | [x](https://github.com/rmit-wgbowley/APU) |
-| Helical RailGun `(CoilGun V2)` | Planned | ~ Mid '27 - TBD | - |
+| HelicalGun `(CoilGun V2)` | Planned | ~ Mid '27 - TBD | - |
 | AEP `(Atmosphere Electric Propulsion)` | Planned | ~ Early '28 (TBD) | - |
 
 
